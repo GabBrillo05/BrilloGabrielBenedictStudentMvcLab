@@ -1,0 +1,15 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+<div class="p-4 p-md-5 mb-4 bg-light rounded-3 border">
+    <div class="container-fluid py-2">
+        <h1 class="display-6 fw-bold">StudentMvcLab Dashboard</h1>
+        <p class="col-md-8 fs-6 text-muted mb-3">Manage departments, courses, students, and enrollments. This build includes search/filtering, student details with enrolled subjects, and department delete protection.</p>
+        <div class="d-flex flex-wrap gap-2">
+            <a class="btn btn-primary" asp-controller="Courses" asp-action="Index">Courses</a>
+            <a class="btn btn-outline-primary" asp-controller="Students" asp-action="Index">Students</a>
+            <a class="btn btn-outline-secondary" asp-controller="Departments" asp-action="Index">Departments</a>
+            <a class="btn btn-outline-secondary" asp-controller="Enrollments" asp-action="Index">Enrollments</a>
+        </div>
+    </div>
+</div>
